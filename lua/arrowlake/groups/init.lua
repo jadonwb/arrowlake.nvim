@@ -11,6 +11,7 @@ local M = {}
 M.groups = {
   "base",
   "blink",
+  "canola",
   "diffview-plus",
   "fff",
   "flash",
