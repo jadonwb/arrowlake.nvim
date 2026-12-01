@@ -42,8 +42,6 @@ renders the rest from `colors.toml`:
 | `omarchy/themed/btop.theme.tpl` | Custom btop layout, rendered by Omarchy |
 | `omarchy/themed/tmux.theme.tpl` | `@primary` / `@selection_bg` for tmux |
 | `extras/opencode/` | OpenCode TUI theme and desktop GUI plugin |
-| `extras/sublime/` | tmTheme used by Sublime and Silicon |
-| `extras/yazi/` | Yazi flavor directory (two files) |
 
 `btop` and `tmux` are user templates in `~/.config/omarchy/themed/`. They apply
 to every Omarchy theme, not only Arrowlake. WezTerm stays a per-theme generated

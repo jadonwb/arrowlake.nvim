@@ -34,7 +34,6 @@ M.groups = {
   "trouble",
   "volt",
   "which-key",
-  "yazi",
 }
 
 ---@param name string
